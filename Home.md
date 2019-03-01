@@ -1,1 +1,3 @@
-Welcome to the mapmint wiki!
+Welcome to the MapMint wiki!
+
+
