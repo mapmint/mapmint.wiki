@@ -34,7 +34,7 @@ Idea(s):
 
 MapMint4ME (MM4ME) is an android application with the capability to record data on the field without internet connectivity. It gives users the facility to store any kind of alphanumeric data. Users are able to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns back to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. In 2017, we added the video and SOS capability to the MM4ME app for convenient remote data acquisition using cell-phones. In this project, we are expecting the student to add the AR capability to the MM4ME app.
 
-**Mentor**: [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
+**Mentor**: [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay), [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde)
 
 **Difficulty**: Medium
 
