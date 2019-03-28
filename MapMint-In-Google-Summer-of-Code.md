@@ -51,7 +51,7 @@ MapMint4ME (MM4ME) is an android application with the capability to record data 
 
 The link to the Github repository should be mentioned in the final **student proposal** for the Google Summer of Code 2019.
 
-The students are encouraged to reach out to [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay) or [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde) for any queries regarding the above-mentioned test. The queries can also be posted to [OSGeo SOC mailing list](soc@lists.osgeo.org).
+The students are encouraged to reach out to [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay) or [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list- soc@lists.osgeo.org.
 
 We are in the process of updating our idea list for the Google Summer of Code 2019. Stay tuned.
 
