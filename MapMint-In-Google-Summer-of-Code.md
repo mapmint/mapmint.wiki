@@ -42,12 +42,12 @@ MapMint4ME (MM4ME) is an android application with the capability to record data 
 
 **Test**: Students interested in working on this project idea has to successfully perform the following tasks in the Student application period.
 - Test for the understanding of Github (Version Control)
-   - Fork the MapMint4ME Github repository and create a task list in the **issues** section of the repository.
+   - Fork the [MapMint4ME](https://github.com/mapmint/MapMint4ME) Github repository and create a task list in the **issues** section of the repository.
 - Test for the understanding of Android Studio and MapMint4ME coding style
-   - Setup Android Studio for development.
+   - Setup [Android Studio](https://developer.android.com/studio) for development.
    - Build the MapMint4ME application on Android Studio.
 - Test for the understanding of Augmented Reality Development
-   - Implement a basic AR feature in the MapMint4ME Android application. It could be an implementation of AR functionality on a button click from the MapMint4ME application.
+   - Implement a basic AR feature in the MapMint4ME Android application. It could be an implementation of AR functionality (based on [ARCore](https://developers.google.com/ar/)) on a button click from the MapMint4ME application.
 
 The link to the Github repository should be mentioned in the final **student proposal** for the Google Summer of Code 2019.
 
