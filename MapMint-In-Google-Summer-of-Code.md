@@ -67,7 +67,7 @@ MapMint is a web-based Geographic Information System (GIS), which is designed to
 - Test for the understanding of Github (Version Control)
    - Fork the [MapMint](https://github.com/mapmint/mapmint) Github repository and create a task list in the **issues** section of the repository.
 - Test for the understanding of Python
-   - Convert <ogr base-vect-ops> from Python 2.x to Python 3.x as an example
+   - Convert ``ogr base-vect-ops`` from Python 2.x to Python 3.x as an example
 
 The link to the Github repository should be mentioned in the final **student proposal** for the Google Summer of Code 2019.
 
