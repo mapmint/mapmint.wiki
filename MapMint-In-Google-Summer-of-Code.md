@@ -53,6 +53,26 @@ The link to the Github repository should be mentioned in the final **student pro
 
 The students are encouraged to reach out to [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay) or [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list- soc@lists.osgeo.org.
 
+2. **Porting MapMint from Python 2.x to Python 3.x.**
+
+MapMint is a web-based Geographic Information System (GIS), which is designed to facilitate deployment of Spatial Data Infrastructure (SDI). In an SDI, geographic data, metadata, tools, and the users are connected in an interactive manner in a framework so as to use the spatial information in an efficient and flexible way. MapMint combines various different software in a complete and coherent web mapping platform, thus helping users in building their own maps and web-applications. These web-services are built on top of the ZOO-Project. In this project, we intend the student to develop code for porting MapMint from Python 2.x to Python 3.x.
+
+**Mentor**: [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay), [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde)
+
+**Difficulty**: Medium
+
+**Pre-requisites**: Understanding of Python, Geographic Information Systems
+
+**Test**: Students interested in working on this project idea has to successfully perform the following tasks in the Student application period.
+- Test for the understanding of Github (Version Control)
+   - Fork the [MapMint](https://github.com/mapmint/mapmint) Github repository and create a task list in the **issues** section of the repository.
+- Test for the understanding of Python
+   - Convert <ogr base-vect-ops> from Python 2.x to Python 3.x as an example
+
+The link to the Github repository should be mentioned in the final **student proposal** for the Google Summer of Code 2019.
+
+The students are encouraged to reach out to [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay) or [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list- soc@lists.osgeo.org.
+
 We are in the process of updating our idea list for the Google Summer of Code 2019. Stay tuned.
 
 We highly encourage students to come up with their own ideas and share them with the community for discussion.
