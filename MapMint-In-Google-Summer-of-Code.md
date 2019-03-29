@@ -30,7 +30,7 @@ Successful: 0
 ### Google Summer of Code 2019
 Idea(s):
 
-#### **Adding Augmented Reality (AR) support to the MapMint4ME Android Application**
+#### **1. Adding Augmented Reality (AR) support to the MapMint4ME Android Application**
 
 MapMint4ME (MM4ME) is an android application with the capability to record data on the field without internet connectivity. It gives users the facility to store any kind of alphanumeric data. Users are able to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns back to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. In 2017, we added the video and SOS capability to the MM4ME app for convenient remote data acquisition using cell-phones. In this project, we are expecting the student to add the AR capability to the MM4ME app.
 
@@ -53,7 +53,7 @@ The link to the Github repository should be mentioned in the final **student pro
 
 The students are encouraged to reach out to [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay) or [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list- soc@lists.osgeo.org.
 
-#### **Porting MapMint from Python 2.x to Python 3.x.**
+#### **2. Porting MapMint from Python 2.x to Python 3.x.**
 
 MapMint is a web-based Geographic Information System (GIS), which is designed to facilitate deployment of Spatial Data Infrastructure (SDI). In an SDI, geographic data, metadata, tools, and the users are connected in an interactive manner in a framework so as to use the spatial information in an efficient and flexible way. MapMint combines various different software in a complete and coherent web mapping platform, thus helping users in building their own maps and web-applications. These web-services are built on top of the ZOO-Project. In this project, we intend the student to develop code for porting MapMint from Python 2.x to Python 3.x.
 
