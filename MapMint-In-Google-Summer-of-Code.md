@@ -111,9 +111,9 @@ In 2018, we added the AR support to the MapMint4ME. The support was to implement
 
 The link to the Github repository should be mentioned in the final **student proposal** for the Google Summer of Code 2020.
 
-The students are encouraged to reach out to [Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/) and [Rajat Shinde](https://www.osgeo.org/member/shinde/) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list - soc(AT)lists(DOT)osgeo(DOT)org.
+The students are encouraged to reach out to [Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/) and [Rajat Shinde](https://www.osgeo.org/member/shinde/) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list - **soc(AT)lists(DOT)osgeo(DOT)org**.
 
 We are in the process of updating our idea list for the Google Summer of Code 2020. Stay tuned.
 
 We highly encourage students to come up with their own ideas and share them with the community for discussion.
-For any details, please send us your queries to the ZOO discuss list- zoo-discuss(AT)lists(DOT)osgeo(DOT)org.
+For any details, please send us your queries to the ZOO discuss list- **zoo-discuss(AT)lists(DOT)osgeo(DOT)org**.
