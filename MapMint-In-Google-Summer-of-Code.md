@@ -86,7 +86,7 @@ Idea(s):
 MapMint4ME (MM4ME) is an android application with the capability to record data on the field without internet connectivity. It gives users the facility to store any kind of alphanumeric data. Users are able to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns back to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. 
 In 2018, we added the AR support to the MapMint4ME. The support was to implement ARScale and CloudAnchor support to the MapMint4ME application. The CloudAnchor was used to implement anchors for representing virtual world object. In this project, we are expecting the student to enhance the AR capability to take the GSoC 2018 development to the next level.
 
-**Mentor**: [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
+**Mentor**: [Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/), [Rajat Shinde](https://www.osgeo.org/member/shinde/)
 
 **Difficulty**: Medium
 
@@ -111,9 +111,9 @@ In 2018, we added the AR support to the MapMint4ME. The support was to implement
 
 The link to the Github repository should be mentioned in the final **student proposal** for the Google Summer of Code 2020.
 
-The students are encouraged to reach out to [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list- soc@lists.osgeo.org.
+The students are encouraged to reach out to [Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/) and [Rajat Shinde](https://www.osgeo.org/member/shinde/) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list - soc(AT)lists(DOT)osgeo(DOT)org.
 
 We are in the process of updating our idea list for the Google Summer of Code 2020. Stay tuned.
 
 We highly encourage students to come up with their own ideas and share them with the community for discussion.
-For any details, please send us your queries to the [ZOO discuss list](zoo-discuss@lists.osgeo.org).
+For any details, please send us your queries to the [ZOO discuss list](zoo-discuss(AT)lists(DOT)osgeo(DOT)org).
