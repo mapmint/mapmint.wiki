@@ -116,4 +116,4 @@ The students are encouraged to reach out to [Gérald Fenoy](https://www.osgeo.or
 We are in the process of updating our idea list for the Google Summer of Code 2020. Stay tuned.
 
 We highly encourage students to come up with their own ideas and share them with the community for discussion.
-For any details, please send us your queries to the [ZOO discuss list](zoo-discuss(AT)lists(DOT)osgeo(DOT)org).
+For any details, please send us your queries to the ZOO discuss list- zoo-discuss(AT)lists(DOT)osgeo(DOT)org.
