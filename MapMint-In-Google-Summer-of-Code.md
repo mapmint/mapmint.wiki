@@ -81,10 +81,10 @@ For any details, please send us your queries to the [ZOO discuss list](zoo-discu
 ### Google Summer of Code 2020
 Idea(s):
 
-#### **1. Enhancing ARScale and CloudAnchor support (implmented in GSoC 2018) to the MapMint4ME Android Application**
+#### **1. Enhancing ARScale and CloudAnchor support (implemented in GSoC 2019) to the MapMint4ME Android Application**
 
 MapMint4ME (MM4ME) is an android application with the capability to record data on the field without internet connectivity. It gives users the facility to store any kind of alphanumeric data. Users are able to take photos, record their position, and view their current location on a map based on the configuration settings of their MapMint server. When the user returns back to a place with access to the internet, the recorded data can be uploaded back to the MapMint server. 
-In 2018, we added the AR support to the MapMint4ME. The support was to implement ARScale and CloudAnchor support to the MapMint4ME application. The CloudAnchor was used to implement anchors for representing virtual world object. In this project, we are expecting the student to enhance the AR capability to take the GSoC 2018 development to the next level.
+In 2019, we added the AR support to the MapMint4ME. The support was to implement ARScale and CloudAnchor support to the MapMint4ME application. The CloudAnchor was used to implement anchors for representing virtual world object. In this project, we are expecting the student to enhance the AR capability to take the GSoC 2019 development to the next level.
 
 **Mentor**: [Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/), [Rajat Shinde](https://www.osgeo.org/member/shinde/)
 
@@ -93,7 +93,7 @@ In 2018, we added the AR support to the MapMint4ME. The support was to implement
 **Pre-requisites**: Android Development for AR applications, Javascript, JAVA
 
 **Idea in Detail**: We are expecting following deliverables from the project:
-- In GSoC 2018, the anchors were stored in Firebase. We are proposing the storage of Anchors locally in the MapMint4ME App and this subsequently can be exported to the Web interface of MapMint.
+- In GSoC 2019, the anchors were stored in Firebase. We are proposing the storage of Anchors locally in the MapMint4ME App and this subsequently can be exported to the Web interface of MapMint.
 - Extending the ARScale support of measuring distance to measure Area of the selected Anchor space.
 - Implement a feature to visualize the GPS details in the MapMint4ME app. The GPS readings should be captured from the inbuilt GPS module of the Cell phone.
 
