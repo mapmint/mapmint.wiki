@@ -117,3 +117,39 @@ We are in the process of updating our idea list for the Google Summer of Code 20
 
 We highly encourage students to come up with their own ideas and share them with the community for discussion.
 For any details, please send us your queries to the ZOO discuss list- **zoo-discuss(AT)lists(DOT)osgeo(DOT)org**.
+
+
+### Google Summer of Code 2021
+Idea(s):
+1. **Implement 3D scene visualization support using Potree and integrate with MapMint**
+ 
+MapMint is a web-based Geographic Information System (GIS), which is designed to facilitate deployment of Spatial Data Infrastructure (SDI). In an SDI, geographic data, metadata, tools, and the users are connected in an interactive manner in a framework so as to use the spatial information in an efficient and flexible way. MapMint combines various different software in a complete and coherent web mapping platform, thus helping users in building their own maps and web-applications. These web-services are built on top of the ZOO-Project. 
+
+**Mentor**: [Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/), [Rajat Shinde](https://www.osgeo.org/member/shinde/)
+
+**Difficulty**: Medium
+
+**Pre-requisites**: Python, JavaScript, 3D Visualization
+
+**Time of the project**: ~175 hrs over 10 weeks
+
+**Idea in Detail**: 
+We are expecting following deliverables from the project:
+
+- We will provide a 3D scene dataset processed using [OpenDroneMap](https://www.opendronemap.org/) for the Potree Visualization.
+- Currently, MapMint project is capable of processing georeferenced imagery out of the box. With this project, we expect to add a support in the form of a layer switcher tab to switch between visualizing the Openlayers map and the 3D visualization using Potree.
+
+**Test**: Students interested in working on this project idea have to successfully perform the following tasks in the Student application period.
+
+- Test for the understanding of GitHub (Version Control)
+    - Fork the [MapMint Github](https://github.com/mapmint/mapmint) repository and create a task list in the issues section of the repository.
+- Test for the understanding of 3D visualization
+    - Setup [Potree](https://github.com/potree/potree) locally and visualize a 3D scene (any of the .las, .obj, .ply file)
+- Create a pull request to the MapMint repository with your code.
+
+The students are encouraged to reach out to [Gérald Fenoy](https://www.osgeo.org/member/gerald-fenoy/) and [Rajat Shinde](https://www.osgeo.org/member/shinde/) for any queries regarding the above-mentioned test. The queries can also be posted to OSGeo SOC mailing list - **soc(AT)lists(DOT)osgeo(DOT)org** or also on the [ZOO Project Slack Channel](zoo-project.slack.com)
+
+We are in the process of updating our idea list for the Google Summer of Code 2021. Stay tuned.
+
+We highly encourage students to come up with their own ideas and share them with the community for discussion.
+For any details, please send us your queries to the ZOO discuss list- **zoo-discuss(AT)lists(DOT)osgeo(DOT)org**.
